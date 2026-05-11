@@ -1,6 +1,6 @@
 # 猫娘表情包
 
-URL模板: `https://cdn.jsdelivr.net/gh/Daizihan0/public-files@main/emojis/{类别}/{情绪}.png`
+URL模板: `https://cdn.jsdmirror.com/gh/Daizihan0/public-files@main/emojis/{类别}/{情绪}.png`
 
 使用: `![情绪](URL模板拼接)` — 中文路径需URL编码
 
